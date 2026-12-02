@@ -47,6 +47,85 @@ Everything was driven from the API (boto3), with no console clicks, in one accou
 
 ## Lab
 
+### Topology
+
+```mermaid
+flowchart TB
+    NSM["AWS Network Security Manager<br/>policy lab-egress · scope tag fw-scope=lab<br/>deployment lab-deploy"]
+    INET(("Internet<br/>test domains"))
+
+    subgraph A["VPC lab-a · 10.10.0.0/16 · fw-scope=lab"]
+        direction TB
+        subgraph A_PRIV1["private-1 (AZ1) · outbound-only"]
+            A1["EC2 lab-a-private-1"]
+            ECSH["ECS container instance<br/>+ awsvpc tasks"]
+        end
+        subgraph A_PRIV2["private-2 (AZ2) · outbound-only"]
+            A2["EC2 lab-a-private-2"]
+        end
+        subgraph A_PUB["public-1 (AZ1) · bidirectional"]
+            AP["EC2 lab-a-public-1<br/>public IP"]
+        end
+        subgraph A_ISO["isolated-1 (AZ1) · exclude"]
+            AI["EC2 lab-a-isolated-1<br/>no IGW route"]
+        end
+        AEP["Interface endpoints: SSM, ECS, Logs<br/>S3 gateway endpoint"]
+        AFW{{"IGW + Automated Internet Firewall<br/>built-in NAT · 1 EIP per AZ"}}
+    end
+
+    subgraph B["VPC lab-b · 10.20.0.0/16 · fw-scope=lab"]
+        direction TB
+        subgraph B_PRIV1["private-1 (AZ1)"]
+            B1["EC2 lab-b-private-1"]
+        end
+        subgraph B_PUB["public-1 (AZ1) · bidirectional"]
+            NGW["NAT gateway (test N8)"]
+        end
+        BEP["Interface endpoints: SSM"]
+        BFW{{"IGW + Automated Internet Firewall<br/>built-in NAT · 1 EIP per AZ"}}
+    end
+
+    subgraph T["VPC lab-target · 10.99.0.0/16 · not in scope"]
+        TGT["Target server, public IP<br/>nginx 80/443/8080 · UDP echo 123/9999"]
+        TIGW["IGW (no firewall)"]
+    end
+
+    subgraph OBS["Logs and metrics"]
+        CWL["CloudWatch Logs<br/>/nfwlab/alert · flow · tls · vpcflow · ecs"]
+        S3["S3 bucket (flow logs, test O5)"]
+        CWM["CloudWatch metrics + alarms<br/>AWS/NetworkFirewall"]
+    end
+
+    NSM -. "creates and manages" .-> AFW
+    NSM -. "creates and manages" .-> BFW
+
+    A1 --> AFW
+    A2 --> AFW
+    ECSH --> AFW
+    AP <--> AFW
+    B1 -- "default route via NAT GW (N8)" --> NGW
+    NGW --> BFW
+    AFW <--> INET
+    BFW <--> INET
+    TIGW <--> INET
+    TGT --- TIGW
+
+    AFW -. logs .-> CWL
+    BFW -. logs .-> CWL
+    BFW -. "flow logs" .-> S3
+    AFW -. metrics .-> CWM
+    BFW -. metrics .-> CWM
+```
+
+**Reading the diagram:**
+- **Arrows:** solid arrows are traffic paths; dotted arrows are management and telemetry.
+- **Private subnets:** the default route goes to the internet gateway, so egress only exists through the firewall's built-in NAT.
+- **lab-b private-1:** for test N8 its default route was moved to the NAT gateway.
+- **Out of scope:** the target VPC is outside the firewall scope and acts as a server we control.
+- **Instance access:** tests run over SSM Run Command through the interface endpoints. No inbound SSH is needed.
+
+### Address plan
+
 ```
 lab-a       10.10.0.0/16  tag fw-scope=lab    private-1 (AZ1), private-2 (AZ2), public-1, isolated-1
                                                 + ECS cluster (1 container instance, awsvpc tasks in private-1)
