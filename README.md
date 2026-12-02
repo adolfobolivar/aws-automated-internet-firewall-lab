@@ -22,7 +22,7 @@ Everything was driven from the API (boto3), with no console clicks, in one accou
 | Classic `STATEFUL` rule groups | ❌ | Refused by NSM: only `FIREWALL` (next-gen) and `IPS` rule groups can be attached |
 | Default action "drop established" | ❌ | Not available. `DROP` + IPS `pass` rules **blocks everything** (handshake is dropped) |
 | Source-scoped allowlist (per-group `HOME_NET`) | ❌ / ✅ workaround | `HOME_NET` on a domain-list group is ignored; explicit `SourceIPs` in `FirewallRules` works |
-| Wildcard `.github.com` | ⚠️ | Matches subdomains **and the apex** `github.com` (classic does not match the apex) |
+| Wildcard `.github.com` | ✅ (documented) | Matches subdomains **and the apex** `github.com`, as the next-gen docs state; classic Network Firewall does not match the apex |
 | SSH by protocol detection | ❌ | `SSH` + `SSH_REQUEST_BANNER_DONE` accept rule never let SSH through |
 | UDP port rule (123 allowed, 9999 not) | ✅ | |
 | ICMP / IP fragments | ✅ dropped | No fragment setting exists; fragmented UDP dropped even in Monitor mode |
@@ -101,7 +101,7 @@ The API reference says the `configuration` of an NSM rule "depends on the rule's
   - Port 8080 is blocked. An allowed `Host:` header on port 8080 passes, as in classic (HTTP_HOST matching isn't port-aware).
   - UDP 123 is allowed and UDP 9999 is blocked.
 - **R3 (wildcards and duplicates):**
-  - `.github.com` also matched the apex `github.com`, which is different from classic Network Firewall.
+  - `.github.com` also matched the apex `github.com`. This is the documented behavior of next-gen domain lists, but it is different from classic Network Firewall, so migrated lists can become broader.
   - Apex + wildcard duplicates are rejected by both engines ("Targets has duplicate values").
 - **R8 (SSH):** a `FirewallRules` accept on `SSH` / `SSH_REQUEST_BANNER_DONE` didn't let SSH through. Connections timed out.
 - **R12 (source-scoped allowlist):**
@@ -216,6 +216,53 @@ Traffic analysis reports (`StartAnalysisReport` / `GetAnalysisReportResults`, th
 - **M7:** Monitor → Enforce took 110 s. NSM went back to `IN_SYNC` after ~40 s, **before** the change was in effect, so `IN_SYNC` can't be used as a "change applied" signal in a pipeline.
 - **M8:** the SSM Run Command smoke test worked as a pipeline gate. It correctly reported `Failed` while the R12 scoping problem let `www.wikipedia.org` through.
 - **Not in scope for this run:** M5/M6 (dev → stage → prod promotion, approval gate), C1 (24 h cost reconciliation), R13–R15, R17, E2/E3, N9–N11, M9/M10.
+
+## Results vs AWS documentation
+
+On 2026-12-02 we compared the results with the AWS Network Firewall developer guide (automated internet firewall, Next Generation policy, firewall rule group, quota and CloudWatch pages) and the Network Security Manager developer guide. The guide pages on getting started, engine hooks, analysis reports and TLS logs were not reviewed.
+
+### Contradicts the documentation
+
+| Test | Documentation says | We observed |
+|---|---|---|
+| R12 source-scoped domain list | Generated domain rules match `HOME_NET`, which can be set in the rule group's `RuleVariables` | `HOME_NET = 10.20.0.0/16` on the group was ignored: lab-a (10.10.x) was allowed. An explicit `SourceIPs` in `FirewallRules` works. Likely a preview defect |
+
+### Partly matches
+
+| Test | Documentation says | We observed |
+|---|---|---|
+| M7 sync status | A resource matching the effective configuration is `IN_SYNC` | `IN_SYNC` ~40 s after the change; traffic changed only at 110 s. It is not a reliable "applied" signal |
+| ECS container association | IP set references (including container associations) are supported in IPS rule groups, not in firewall rule groups | FIREWALL group rejected it (matches). The IPS alert rule referencing it was accepted but never fired (not explained in docs) |
+
+### Matches the documentation
+
+| Test | Documentation | Result |
+|---|---|---|
+| R3 wildcard | `.example.com` matches `example.com` and all subdomains | Same |
+| R4 default actions | Drop (default), Accept, Alert, Reject; explicit accept needed at each connection hook | Same; no "drop established", which explains why Enforce run 1 blocked everything |
+| Domain lists | Generated only as accept (allowlist) rules in firewall rule groups | Same (`ALERTLIST`/`DENYLIST` rejected) |
+| O9 Monitor mode | Evaluates and logs every connection, blocks nothing | Same (no "would block" marker is documented or present) |
+| N8 NAT gateway | Traffic behind a NAT gateway is filtered, not re-NATed, keeps the NAT gateway IP (flexible connectivity) | Same |
+| E1 built-in NAT | Separate NAT IP addresses per VPC | Same (one per VPC per AZ) |
+| N2 flow logs | `traffic-path = 9` for egress processed by the firewall | Same |
+| O7 metrics | `AWS/NetworkFirewall`, Engine `Firewall`/`IPS`/`System`, `FirewallDefaultActionApplied` etc. | Same |
+
+### Not covered by the documentation (new information from this test)
+
+- **Rule groups and rule format**
+  - Classic `STATEFUL` rule groups are refused. Only `FIREWALL` and `IPS` groups attach.
+  - The NSM rule `configuration` keys for IGW firewalls (see [NSM rule format](#nsm-rule-format-undocumented)).
+- **Connectivity and NAT**
+  - With an existing NAT gateway and `outbound-only` connectivity, traffic is dropped silently.
+  - Firewall logs show the NAT gateway private IP, not the workload's.
+  - One EIP per AZ, stable across policy changes.
+  - The `NAT` engine metrics `AllocatedEIPCount` and `ErrorPortAllocation`.
+- **Logs and reports**
+  - Log field names for IGW firewalls, the ~110 s delivery delay, and empty TLS logs.
+  - Traffic analysis reports are not available for IGW firewalls.
+- **Management and rules**
+  - The Network Firewall API refuses changes to IGW firewalls and their policies, **but referenced rule groups stay editable outside NSM**.
+  - An SSH accept rule on `SSH_REQUEST_BANNER_DONE` did not pass SSH.
 
 ## Reproducing
 
