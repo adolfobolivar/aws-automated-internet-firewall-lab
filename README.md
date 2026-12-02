@@ -351,10 +351,7 @@ On 2026-12-02 we compared the results with the AWS Network Firewall developer gu
    - Everything is tagged `lab=nfwlab`.
    - Runtime state goes to `raw-output/` (git-ignored, because it contains account IDs and IPs).
    - The lab costs roughly $1–1.5 per hour while running (firewall per VPC per AZ, interface endpoints, NAT gateway, small instances).
-4. **Tear down:**
-   - Delete the NSM deployment, then the policy, scopes and rules.
-   - Wait for the IGW firewalls to disappear.
-   - Delete the NAT gateway, instances, endpoints, VPCs, rule groups, log groups, S3 bucket and IAM roles.
+4. **Tear down:** run [`lab/teardown.py`](lab/teardown.py). It deletes everything the lab created, in dependency order, using the IDs recorded in `raw-output/state.json`, and it is safe to re-run. In our run, deleting the NSM deployment removed the IGW firewalls in about 5 minutes and **released their service-managed NAT EIPs automatically** (the last part of test E1).
 
 ## Disclaimer
 
