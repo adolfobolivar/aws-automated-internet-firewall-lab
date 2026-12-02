@@ -1,0 +1,4 @@
+{
+ "resolved_cidr_count_with_running_task": 1,
+ "rule_group": "ERROR: An error occurred (InvalidRequestException) when calling the CreateRuleGroup operation: IPSetReferences are not supported in FIREWALL rule groups"
+}

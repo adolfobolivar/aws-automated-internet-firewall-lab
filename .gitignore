@@ -1,0 +1,9 @@
+# never publish
+raw-output/
+*.pdf
+.aws-credentials
+.env
+*.pem
+__pycache__/
+.venv/
+.DS_Store

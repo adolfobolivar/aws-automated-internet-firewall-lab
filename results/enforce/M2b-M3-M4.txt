@@ -1,0 +1,7 @@
+{
+ "M2 update_firewall_policy_v2(DefaultAction=ACCEPT)": "An error occurred (InvalidRequestException) when calling the UpdateFirewallPolicyV2 operation: This resource is managed by AWS Network Security Manager and can only be modified through Network Security Manager.",
+ "M3 update_rule_group (add www.iana.org)": "accepted",
+ "M3 instance loop": "flipped_after=40s",
+ "M4 revert (remove www.iana.org)": "accepted",
+ "M4 instance loop": "flipped_after=50s"
+}

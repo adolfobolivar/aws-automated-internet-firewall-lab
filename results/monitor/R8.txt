@@ -1,0 +1,2 @@
+ssh TARGET_IP: ec2-user@TARGET_IP: Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
+ssh github.com: user@example.invalid: Permission denied (publickey).

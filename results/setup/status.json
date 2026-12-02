@@ -1,0 +1,83 @@
+{
+ "sync": {
+  "resourceSynchronizationStatuses": [
+   {
+    "synchronizationStatus": "NOT_APPLICABLE",
+    "accountId": "111122223333",
+    "resourceArn": "arn:aws:ec2:us-east-1:111122223333:vpc/vpc-00000000000000001",
+    "updatedAt": "2026-12-02 01:49:09.963000+00:00",
+    "evaluatedAt": "2026-12-02 01:49:09.963000+00:00"
+   },
+   {
+    "synchronizationStatus": "NOT_APPLICABLE",
+    "accountId": "111122223333",
+    "resourceArn": "arn:aws:ec2:us-east-1:111122223333:vpc/vpc-00000000000000002",
+    "updatedAt": "2026-12-02 01:49:10.531000+00:00",
+    "evaluatedAt": "2026-12-02 01:49:10.531000+00:00"
+   },
+   {
+    "synchronizationStatus": "NOT_APPLICABLE",
+    "accountId": "111122223333",
+    "resourceArn": "arn:aws:ec2:us-east-1:111122223333:vpc/vpc-t-vpc",
+    "updatedAt": "2026-12-02 01:49:10.730000+00:00",
+    "evaluatedAt": "2026-12-02 01:49:10.730000+00:00"
+   },
+   {
+    "synchronizationStatus": "OUT_OF_SYNC",
+    "accountId": "111122223333",
+    "resourceArn": "arn:aws:ec2:us-east-1:111122223333:vpc/vpc-b-vpc",
+    "updatedAt": "2026-12-02 01:57:25.697000+00:00",
+    "outOfSyncReasons": {
+     "reasons": {
+      "IGW_FIREWALL": {
+       "missingFirewall": "IGW firewall is not ready: status=PROVISIONING, configurationSyncState=PENDING"
+      }
+     }
+    },
+    "evaluatedAt": "2026-12-02 01:57:25.697000+00:00"
+   },
+   {
+    "synchronizationStatus": "OUT_OF_SYNC",
+    "accountId": "111122223333",
+    "resourceArn": "arn:aws:ec2:us-east-1:111122223333:vpc/vpc-a-vpc",
+    "updatedAt": "2026-12-02 01:57:54.426000+00:00",
+    "outOfSyncReasons": {
+     "reasons": {
+      "IGW_FIREWALL": {
+       "missingFirewall": "IGW firewall is not ready: status=PROVISIONING, configurationSyncState=PENDING"
+      }
+     }
+    },
+    "evaluatedAt": "2026-12-02 01:57:54.426000+00:00"
+   }
+  ]
+ },
+ "firewalls": [
+  {
+   "name": "vpc-a-vpc",
+   "status": "READY",
+   "sync": {
+    "unknown": {},
+    "us-east-1a": "READY",
+    "us-east-1b": "READY",
+    "us-east-1c": {},
+    "us-east-1d": {},
+    "us-east-1f": {}
+   },
+   "policy": "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008"
+  },
+  {
+   "name": "vpc-b-vpc",
+   "status": "READY",
+   "sync": {
+    "unknown": {},
+    "us-east-1a": "READY",
+    "us-east-1b": "READY",
+    "us-east-1c": {},
+    "us-east-1d": {},
+    "us-east-1f": {}
+   },
+   "policy": "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008"
+  }
+ ]
+}

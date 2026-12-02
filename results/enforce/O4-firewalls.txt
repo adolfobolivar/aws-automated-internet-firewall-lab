@@ -1,0 +1,20 @@
+[
+ {
+  "firewall_name": "vpc-a-vpc",
+  "availability_zone": "us-east-1a",
+  "n": "9554"
+ },
+ {
+  "firewall_name": "vpc-b-vpc",
+  "availability_zone": "us-east-1a",
+  "n": "533"
+ },
+ {
+  "firewall_name": "vpc-a-vpc",
+  "availability_zone": "us-east-1b",
+  "n": "344"
+ },
+ {
+  "n": "2"
+ }
+]

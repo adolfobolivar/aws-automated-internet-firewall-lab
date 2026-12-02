@@ -1,0 +1,464 @@
+[
+ {
+  "firewall": {
+   "UpdateToken": "00000000-0000-0000-0000-000000000009",
+   "Firewall": {
+    "FirewallName": "vpc-a-vpc",
+    "FirewallArn": "arn:aws:network-firewall:us-east-1:111122223333:igw-firewall/vpc-a-vpc",
+    "FirewallPolicyArn": "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008",
+    "VpcId": "vpc-a-vpc",
+    "DeleteProtection": false,
+    "SubnetChangeProtection": false,
+    "FirewallPolicyChangeProtection": false,
+    "FirewallId": "00000000-0000-0000-0000-000000000010",
+    "Tags": [
+     {
+      "Key": "aws:network-firewall:NSMManaged",
+      "Value": "true"
+     },
+     {
+      "Key": "NSMManaged",
+      "Value": "true"
+     }
+    ],
+    "EncryptionConfiguration": {
+     "KeyId": "AWS_OWNED_KMS_KEY",
+     "Type": "AWS_OWNED_KMS_KEY"
+    },
+    "AvailabilityZoneMappings": [
+     {
+      "AvailabilityZone": "use1-az5"
+     },
+     {
+      "AvailabilityZone": "use1-az1"
+     },
+     {
+      "AvailabilityZone": "use1-az6"
+     },
+     {
+      "AvailabilityZone": "use1-az9"
+     },
+     {
+      "AvailabilityZone": "use1-az8"
+     },
+     {
+      "AvailabilityZone": "use1-az4"
+     },
+     {
+      "AvailabilityZone": "use1-az7"
+     },
+     {
+      "AvailabilityZone": "use1-az2"
+     }
+    ],
+    "AvailabilityZoneChangeProtection": false,
+    "IgwFirewallConfiguration": {
+     "EnforcementMode": "POLICY_CONTROLLED"
+    }
+   },
+   "FirewallStatus": {
+    "Status": "READY",
+    "ConfigurationSyncStateSummary": "IN_SYNC",
+    "SyncStates": {
+     "unknown": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     },
+     "us-east-1a": {
+      "Attachment": {
+       "Status": "READY"
+      },
+      "Config": {
+       "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000011"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-alert-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000012"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000013"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-scoped-b": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000014"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-ports": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000015"
+       }
+      },
+      "AddressTranslations": {
+       "PublicIPv4Addresses": [
+        "203.0.113.1"
+       ]
+      }
+     },
+     "us-east-1b": {
+      "Attachment": {
+       "Status": "READY"
+      },
+      "Config": {
+       "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000011"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-alert-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000012"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000013"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-scoped-b": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000014"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-ports": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000015"
+       }
+      },
+      "AddressTranslations": {
+       "PublicIPv4Addresses": [
+        "203.0.113.2"
+       ]
+      }
+     },
+     "us-east-1c": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     },
+     "us-east-1d": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     },
+     "us-east-1f": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     }
+    }
+   }
+  },
+  "policy": {
+   "UpdateToken": "00000000-0000-0000-0000-000000000011",
+   "FirewallPolicyV2Response": {
+    "FirewallPolicyV2Name": "NSM-nsmid0001-00000000-0000-0000-0000-000000000008",
+    "FirewallPolicyV2Arn": "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008",
+    "FirewallPolicyV2Id": "00000000-0000-0000-0000-000000000016",
+    "Description": "lab-egress",
+    "FirewallPolicyV2Status": "ACTIVE",
+    "Tags": [
+     {
+      "Key": "aws:network-firewall:NSMManaged",
+      "Value": "true"
+     },
+     {
+      "Key": "NSMManaged",
+      "Value": "true"
+     }
+    ],
+    "ConsumedFirewallRuleCapacity": 0,
+    "ConsumedIpsRuleCapacity": 300,
+    "ConsumedIpsDomainCapacity": 0,
+    "NumberOfAssociations": 2,
+    "EncryptionConfiguration": {
+     "KeyId": "AWS_OWNED_KMS_KEY",
+     "Type": "AWS_OWNED_KMS_KEY"
+    },
+    "LastModifiedTime": "2026-12-01 20:49:04.697000-05:00"
+   },
+   "FirewallPolicyV2": {
+    "IpsRuleGroupEntries": [
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-alert-domains"
+     },
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-domains"
+     },
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-scoped-b"
+     },
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-ports"
+     }
+    ],
+    "PolicyMode": "MONITOR",
+    "FirewallDefaultAction": "DROP",
+    "StatefulEngineOptions": {
+     "StreamExceptionPolicy": "REJECT"
+    }
+   }
+  },
+  "logging": {
+   "FirewallArn": "arn:aws:network-firewall:us-east-1:111122223333:igw-firewall/vpc-a-vpc",
+   "LoggingConfiguration": {
+    "LogDestinationConfigs": [
+     {
+      "LogType": "FLOW",
+      "LogDestinationType": "CloudWatchLogs",
+      "LogDestination": {
+       "logGroup": "/nfwlab/flow"
+      }
+     },
+     {
+      "LogType": "TLS",
+      "LogDestinationType": "CloudWatchLogs",
+      "LogDestination": {
+       "logGroup": "/nfwlab/tls"
+      }
+     },
+     {
+      "LogType": "ALERT",
+      "LogDestinationType": "CloudWatchLogs",
+      "LogDestination": {
+       "logGroup": "/nfwlab/alert"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "firewall": {
+   "UpdateToken": "00000000-0000-0000-0000-000000000017",
+   "Firewall": {
+    "FirewallName": "vpc-b-vpc",
+    "FirewallArn": "arn:aws:network-firewall:us-east-1:111122223333:igw-firewall/vpc-b-vpc",
+    "FirewallPolicyArn": "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008",
+    "VpcId": "vpc-b-vpc",
+    "DeleteProtection": false,
+    "SubnetChangeProtection": false,
+    "FirewallPolicyChangeProtection": false,
+    "FirewallId": "00000000-0000-0000-0000-000000000018",
+    "Tags": [
+     {
+      "Key": "aws:network-firewall:NSMManaged",
+      "Value": "true"
+     },
+     {
+      "Key": "NSMManaged",
+      "Value": "true"
+     }
+    ],
+    "EncryptionConfiguration": {
+     "KeyId": "AWS_OWNED_KMS_KEY",
+     "Type": "AWS_OWNED_KMS_KEY"
+    },
+    "AvailabilityZoneMappings": [
+     {
+      "AvailabilityZone": "use1-az5"
+     },
+     {
+      "AvailabilityZone": "use1-az1"
+     },
+     {
+      "AvailabilityZone": "use1-az6"
+     },
+     {
+      "AvailabilityZone": "use1-az9"
+     },
+     {
+      "AvailabilityZone": "use1-az8"
+     },
+     {
+      "AvailabilityZone": "use1-az4"
+     },
+     {
+      "AvailabilityZone": "use1-az7"
+     },
+     {
+      "AvailabilityZone": "use1-az2"
+     }
+    ],
+    "AvailabilityZoneChangeProtection": false,
+    "IgwFirewallConfiguration": {
+     "EnforcementMode": "POLICY_CONTROLLED"
+    }
+   },
+   "FirewallStatus": {
+    "Status": "READY",
+    "ConfigurationSyncStateSummary": "IN_SYNC",
+    "SyncStates": {
+     "unknown": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     },
+     "us-east-1a": {
+      "Attachment": {
+       "Status": "READY"
+      },
+      "Config": {
+       "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000011"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-alert-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000012"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000013"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-scoped-b": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000014"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-ports": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000015"
+       }
+      },
+      "AddressTranslations": {
+       "PublicIPv4Addresses": [
+        "203.0.113.3"
+       ]
+      }
+     },
+     "us-east-1b": {
+      "Attachment": {
+       "Status": "READY"
+      },
+      "Config": {
+       "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000011"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-alert-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000012"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-domains": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000013"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-scoped-b": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000014"
+       },
+       "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-ports": {
+        "SyncStatus": "IN_SYNC",
+        "UpdateToken": "00000000-0000-0000-0000-000000000015"
+       }
+      },
+      "AddressTranslations": {
+       "PublicIPv4Addresses": [
+        "203.0.113.4"
+       ]
+      }
+     },
+     "us-east-1c": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     },
+     "us-east-1d": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     },
+     "us-east-1f": {
+      "Attachment": {
+       "Status": "STANDBY"
+      },
+      "Config": {}
+     }
+    }
+   }
+  },
+  "policy": {
+   "UpdateToken": "00000000-0000-0000-0000-000000000011",
+   "FirewallPolicyV2Response": {
+    "FirewallPolicyV2Name": "NSM-nsmid0001-00000000-0000-0000-0000-000000000008",
+    "FirewallPolicyV2Arn": "arn:aws:network-firewall:us-east-1:111122223333:firewall-policy-v2/NSM-nsmid0001-00000000-0000-0000-0000-000000000008",
+    "FirewallPolicyV2Id": "00000000-0000-0000-0000-000000000016",
+    "Description": "lab-egress",
+    "FirewallPolicyV2Status": "ACTIVE",
+    "Tags": [
+     {
+      "Key": "aws:network-firewall:NSMManaged",
+      "Value": "true"
+     },
+     {
+      "Key": "NSMManaged",
+      "Value": "true"
+     }
+    ],
+    "ConsumedFirewallRuleCapacity": 0,
+    "ConsumedIpsRuleCapacity": 300,
+    "ConsumedIpsDomainCapacity": 0,
+    "NumberOfAssociations": 2,
+    "EncryptionConfiguration": {
+     "KeyId": "AWS_OWNED_KMS_KEY",
+     "Type": "AWS_OWNED_KMS_KEY"
+    },
+    "LastModifiedTime": "2026-12-01 20:49:04.697000-05:00"
+   },
+   "FirewallPolicyV2": {
+    "IpsRuleGroupEntries": [
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-alert-domains"
+     },
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-domains"
+     },
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-allow-scoped-b"
+     },
+     {
+      "ResourceArn": "arn:aws:network-firewall:us-east-1:111122223333:ips-rulegroup/lab-ips-ports"
+     }
+    ],
+    "PolicyMode": "MONITOR",
+    "FirewallDefaultAction": "DROP",
+    "StatefulEngineOptions": {
+     "StreamExceptionPolicy": "REJECT"
+    }
+   }
+  },
+  "logging": {
+   "FirewallArn": "arn:aws:network-firewall:us-east-1:111122223333:igw-firewall/vpc-b-vpc",
+   "LoggingConfiguration": {
+    "LogDestinationConfigs": [
+     {
+      "LogType": "FLOW",
+      "LogDestinationType": "CloudWatchLogs",
+      "LogDestination": {
+       "logGroup": "/nfwlab/flow"
+      }
+     },
+     {
+      "LogType": "TLS",
+      "LogDestinationType": "CloudWatchLogs",
+      "LogDestination": {
+       "logGroup": "/nfwlab/tls"
+      }
+     },
+     {
+      "LogType": "ALERT",
+      "LogDestinationType": "CloudWatchLogs",
+      "LogDestination": {
+       "logGroup": "/nfwlab/alert"
+      }
+     }
+    ]
+   }
+  }
+ }
+]

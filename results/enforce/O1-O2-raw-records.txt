@@ -1,0 +1,21 @@
+{
+ "/nfwlab/alert": [],
+ "/nfwlab/alert streams": [
+  "/aws/network-firewall/alert/vpc-a-vpc_2026-12-02-01",
+  "/aws/network-firewall/alert/vpc-a-vpc_2026-12-02-02",
+  "/aws/network-firewall/alert/vpc-b-vpc_2026-12-02-01",
+  "/aws/network-firewall/alert/vpc-b-vpc_2026-12-02-02",
+  "log_stream_created_by_aws_to_validate_log_delivery_subscriptions"
+ ],
+ "/nfwlab/flow": [],
+ "/nfwlab/flow streams": [
+  "/aws/network-firewall/flow/vpc-a-vpc_2026-12-02-01",
+  "/aws/network-firewall/flow/vpc-a-vpc_2026-12-02-02",
+  "/aws/network-firewall/flow/vpc-b-vpc_2026-12-02-02",
+  "log_stream_created_by_aws_to_validate_log_delivery_subscriptions"
+ ],
+ "/nfwlab/tls": [],
+ "/nfwlab/tls streams": [
+  "log_stream_created_by_aws_to_validate_log_delivery_subscriptions"
+ ]
+}

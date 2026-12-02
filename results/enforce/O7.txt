@@ -1,0 +1,346 @@
+{
+ "metrics": [
+  [
+   "AllocatedEIPCount",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=NAT"
+  ],
+  [
+   "AllocatedEIPCount",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=NAT"
+  ],
+  [
+   "AllocatedEIPCount",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=NAT"
+  ],
+  [
+   "AllocatedEIPCount",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=NAT"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=IPS"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=IPS"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=IPS"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "DroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=IPS"
+  ],
+  [
+   "ErrorPortAllocation",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=NAT"
+  ],
+  [
+   "ErrorPortAllocation",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=NAT"
+  ],
+  [
+   "ErrorPortAllocation",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=NAT"
+  ],
+  [
+   "ErrorPortAllocation",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=NAT"
+  ],
+  [
+   "FirewallDefaultActionApplied",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "FirewallDefaultActionApplied",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "FirewallDefaultActionApplied",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "FirewallDefaultActionApplied",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "InvalidDroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "InvalidDroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "InvalidDroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "InvalidDroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "OtherDroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "OtherDroppedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "OtherDroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "OtherDroppedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=IPS"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=IPS"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=IPS"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "PassedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=IPS"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "ReceivedBytes",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "ReceivedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=IPS"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=IPS"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=IPS"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall"
+  ],
+  [
+   "RejectedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=IPS"
+  ],
+  [
+   "StreamExceptionPolicyPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "StreamExceptionPolicyPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "StreamExceptionPolicyPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "StreamExceptionPolicyPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "TLSReceivedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "TLSReceivedPackets",
+   "FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ],
+  [
+   "TLSReceivedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System"
+  ],
+  [
+   "TLSReceivedPackets",
+   "FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System"
+  ]
+ ],
+ "sums_last_2h": {
+  "AllocatedEIPCount FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=NAT": 27.0,
+  "AllocatedEIPCount FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=NAT": 26.0,
+  "AllocatedEIPCount FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=NAT": 26.0,
+  "AllocatedEIPCount FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=NAT": 27.0,
+  "DroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 2569.0,
+  "DroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=IPS": 0.0,
+  "DroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 92.0,
+  "DroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=IPS": 0.0,
+  "DroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 71.0,
+  "DroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=IPS": 0.0,
+  "DroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 0.0,
+  "DroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=IPS": 0.0,
+  "ErrorPortAllocation FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=NAT": 0.0,
+  "ErrorPortAllocation FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=NAT": 0.0,
+  "ErrorPortAllocation FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=NAT": 0.0,
+  "ErrorPortAllocation FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=NAT": 0.0,
+  "FirewallDefaultActionApplied FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 2569.0,
+  "FirewallDefaultActionApplied FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 92.0,
+  "FirewallDefaultActionApplied FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 71.0,
+  "FirewallDefaultActionApplied FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 0.0,
+  "InvalidDroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "InvalidDroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "InvalidDroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "InvalidDroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "OtherDroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "OtherDroppedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "OtherDroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "OtherDroppedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "PassedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 46469.0,
+  "PassedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=IPS": 46469.0,
+  "PassedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 174.0,
+  "PassedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=IPS": 174.0,
+  "PassedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 306.0,
+  "PassedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=IPS": 306.0,
+  "PassedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 0.0,
+  "PassedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=IPS": 0.0,
+  "ReceivedBytes FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 60206044.0,
+  "ReceivedBytes FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System": 60217089.0,
+  "ReceivedBytes FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 55840.0,
+  "ReceivedBytes FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System": 55840.0,
+  "ReceivedBytes FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 79558.0,
+  "ReceivedBytes FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System": 79558.0,
+  "ReceivedBytes FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 0.0,
+  "ReceivedBytes FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "ReceivedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 49037.0,
+  "ReceivedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System": 49125.0,
+  "ReceivedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 266.0,
+  "ReceivedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System": 266.0,
+  "ReceivedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 377.0,
+  "ReceivedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System": 377.0,
+  "ReceivedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 0.0,
+  "ReceivedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "RejectedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 0.0,
+  "RejectedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=IPS": 0.0,
+  "RejectedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 0.0,
+  "RejectedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=IPS": 0.0,
+  "RejectedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=Firewall": 0.0,
+  "RejectedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=IPS": 0.0,
+  "RejectedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=Firewall": 0.0,
+  "RejectedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=IPS": 0.0,
+  "StreamExceptionPolicyPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "StreamExceptionPolicyPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "StreamExceptionPolicyPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "StreamExceptionPolicyPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "TLSReceivedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "TLSReceivedPackets FirewallName=vpc-a-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0,
+  "TLSReceivedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1a,Engine=System": 0.0,
+  "TLSReceivedPackets FirewallName=vpc-b-vpc,AvailabilityZone=us-east-1b,Engine=System": 0.0
+ }
+}

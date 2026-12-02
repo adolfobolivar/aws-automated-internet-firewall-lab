@@ -1,0 +1,2 @@
+Status=Failed
+000 https://example.com (want allowed)

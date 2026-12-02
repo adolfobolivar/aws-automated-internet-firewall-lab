@@ -1,0 +1,15 @@
+000  https://example.com
+000  https://checkip.amazonaws.com
+000  https://www.wikipedia.org
+000  https://www.iana.org
+000  http://httpbin.org/get
+000  http://neverssl.com/
+000  https://api.github.com
+000  https://docs.github.com
+000  https://github.com
+000  -k https://TARGET_IP/
+000  http://TARGET_IP/
+000  http://TARGET_IP:8080/
+000  -H Host: httpbin.org http://TARGET_IP:8080/
+NO REPLY timed out ['TARGET_IP', '123']
+NO REPLY timed out ['TARGET_IP', '9999']

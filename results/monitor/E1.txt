@@ -1,0 +1,43 @@
+{
+ "A_I_PRIV1": "203.0.113.1",
+ "A_I_PRIV2": "203.0.113.2",
+ "B_I_PRIV1": "203.0.113.3",
+ "addresses": [
+  {
+   "AllocationId": "eipalloc-00000000000000001",
+   "AssociationId": "eipassoc-00000000000000001",
+   "Domain": "vpc",
+   "PublicIpv4Pool": "amazon",
+   "NetworkBorderGroup": "us-east-1",
+   "ServiceManaged": "igw-firewall",
+   "PublicIp": "203.0.113.3"
+  },
+  {
+   "AllocationId": "eipalloc-00000000000000002",
+   "AssociationId": "eipassoc-00000000000000002",
+   "Domain": "vpc",
+   "PublicIpv4Pool": "amazon",
+   "NetworkBorderGroup": "us-east-1",
+   "ServiceManaged": "igw-firewall",
+   "PublicIp": "203.0.113.1"
+  },
+  {
+   "AllocationId": "eipalloc-00000000000000003",
+   "AssociationId": "eipassoc-00000000000000003",
+   "Domain": "vpc",
+   "PublicIpv4Pool": "amazon",
+   "NetworkBorderGroup": "us-east-1",
+   "ServiceManaged": "igw-firewall",
+   "PublicIp": "203.0.113.2"
+  },
+  {
+   "AllocationId": "eipalloc-00000000000000004",
+   "AssociationId": "eipassoc-00000000000000004",
+   "Domain": "vpc",
+   "PublicIpv4Pool": "amazon",
+   "NetworkBorderGroup": "us-east-1",
+   "ServiceManaged": "igw-firewall",
+   "PublicIp": "203.0.113.4"
+  }
+ ]
+}

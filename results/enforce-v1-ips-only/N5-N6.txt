@@ -1,0 +1,5 @@
+307  https://s3.us-east-1.amazonaws.com/
+2606:4700::6812:18e8 www.iana.org.cdn.cloudflare.net www.iana.org
+2606:4700::6812:19e8 www.iana.org.cdn.cloudflare.net www.iana.org
+2606:4700:10::6814:179a example.com
+2606:4700:10::ac42:93f3 example.com

@@ -1,0 +1,8 @@
+task=00000000000000000000000000000004 ip=10.10.1.11 stopped=Essential container in task exited exit=0 reason=None
+200  https://example.com
+000  https://www.iana.org
+200  http://httpbin.org/get
+000  http://neverssl.com/
+200  https://api.github.com
+000  -k https://TARGET_IP/
+000  http://TARGET_IP:8080/

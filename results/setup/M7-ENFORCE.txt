@@ -1,0 +1,10 @@
+mode=ENFORCE
+rule saved at t=0
+instance loop: flipped_after=110s code=000
+NSM sync samples (seconds since save, status):
+  1s {'vpc-b-vpc': 'IN_SYNC', 'vpc-a-vpc': 'IN_SYNC'}
+  21s {'vpc-b-vpc': 'IN_SYNC', 'vpc-a-vpc': 'OUT_OF_SYNC'}
+  41s {'vpc-b-vpc': 'IN_SYNC', 'vpc-a-vpc': 'IN_SYNC'}
+  62s {'vpc-b-vpc': 'IN_SYNC', 'vpc-a-vpc': 'IN_SYNC'}
+  82s {'vpc-b-vpc': 'IN_SYNC', 'vpc-a-vpc': 'IN_SYNC'}
+  102s {'vpc-b-vpc': 'IN_SYNC', 'vpc-a-vpc': 'IN_SYNC'}

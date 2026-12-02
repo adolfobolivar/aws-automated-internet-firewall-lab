@@ -1,0 +1,12 @@
+{
+ "vpc-a-vpc": {
+  "list": "An error occurred (InvalidRequestException) when calling the ListAnalysisReports operation: Resource Type and Arn(Type in Arn) do not match",
+  "start TLS_SNI": "An error occurred (InvalidRequestException) when calling the StartAnalysisReport operation: Resource Type and Arn(Type in Arn) do not match",
+  "start HTTP_HOST": "An error occurred (InvalidRequestException) when calling the StartAnalysisReport operation: Resource Type and Arn(Type in Arn) do not match"
+ },
+ "vpc-b-vpc": {
+  "list": "An error occurred (InvalidRequestException) when calling the ListAnalysisReports operation: Resource Type and Arn(Type in Arn) do not match",
+  "start TLS_SNI": "An error occurred (InvalidRequestException) when calling the StartAnalysisReport operation: Resource Type and Arn(Type in Arn) do not match",
+  "start HTTP_HOST": "An error occurred (InvalidRequestException) when calling the StartAnalysisReport operation: Resource Type and Arn(Type in Arn) do not match"
+ }
+}

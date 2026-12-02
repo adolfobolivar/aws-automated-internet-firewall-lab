@@ -1,0 +1,3425 @@
+[
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "11707",
+  "n": "987"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "103",
+  "event.dest_port": "123",
+  "n": "82"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9003",
+  "n": "147"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "19",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "1000",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "443",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "443",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "1002",
+  "event.tls.sni": "api.github.com",
+  "event.dest_port": "443",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "1004",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "443",
+  "n": "10"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "17183",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "LAB_A_PUBLIC_IP",
+  "event.dest_port": "80",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "1007",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "80",
+  "n": "7"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "22",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "161",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "8080",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "443",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "53",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9999",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "1007",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "8080",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "80",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "1002",
+  "event.tls.sni": "docs.github.com",
+  "event.dest_port": "443",
+  "n": "3"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "neverssl.com",
+  "event.dest_port": "80",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2443",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "443",
+  "n": "82"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2375",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "24386",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "63144",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "69",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55257",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "14877",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "61327",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1433",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "10430",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "62171",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "123",
+  "n": "54"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8009",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3006",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8001",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "10243",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "46581",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3389",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9403",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "49065",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "13740",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "15913",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1200",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "10204",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "49689",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "20000",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "964",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "7070",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1762",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5688",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "65535",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9796",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "6396",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8332",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9942",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "4761",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "45716",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1883",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8735",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "32980",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1912",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3301",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "61959",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8080",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "11312",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "20041",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9518",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48523",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "42791",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "80",
+  "n": "11"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "30864",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5353",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "7210",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "24911",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8888",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "21031",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8082",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "25021",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5006",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "20212",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "4913",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5060",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "6316",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3820",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "18140",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33888",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48396",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55443",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9917",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "65504",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "46542",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "0",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8069",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8181",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "53138",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "4444",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50805",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9475",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2222",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8880",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "11434",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "15472",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "21",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2816",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "10005",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48588",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "63320",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1026",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "21212",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1873",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35153",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "45905",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55888",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2506",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1102",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "34604",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "27170",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33602",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "11572",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9367",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3209",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "7279",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3454",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43850",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "46269",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "32604",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "42239",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "4524",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "49061",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9830",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38078",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9381",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "65408",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "30005",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "65163",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8088",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "54726",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5986",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "47593",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9141",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3165",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8900",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "47584",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "7",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "45876",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3629",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5243",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "64308",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "23250",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "blocked",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "7963",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "51596",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "40416",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "44706",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "33268",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "54672",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "52030",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "52188",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "35404",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "34688",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "53998",
+  "n": "41"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "35984",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "58824",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "35076",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "29842",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "443",
+  "n": "1095"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "11707",
+  "n": "620"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35404",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "443",
+  "n": "864"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9003",
+  "n": "120"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "42080",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "500",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "500",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "54672",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "42678",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44706",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "110",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "47180",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "44822",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35076",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "20547",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8605",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "53494",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "53998",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52188",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3307",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "58112",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "34900",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "104",
+  "event.dest_port": "123",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "123",
+  "n": "96"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "34900",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "123",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "60478",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "60478",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "56726",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "56726",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "59182",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "59182",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "52374",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "51596",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "36065",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3178",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "32880",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "40416",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "48182",
+  "n": "41"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52030",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "58824",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33268",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "34688",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35984",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "42080",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "42678",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "30604",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44822",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "53494",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "58112",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52374",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "56344",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8000",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "49149",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "49149",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "22117",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "34415",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "58751",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "34415",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "40493",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "42666",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "42666",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "40493",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "32880",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9922",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48182",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "47434",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "20256",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "6065",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8090",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "6379",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9795",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35180",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "55109",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55109",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "50403",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50403",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44119",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "33671",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33671",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "45030",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "44119",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "40352",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "53449",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "53449",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "37063",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "37063",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55995",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "46194",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "55995",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "53473",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "53473",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44820",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35706",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9702",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "35706",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "46061",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "41176",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "41176",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8282",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38519",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "38519",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "35694",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52948",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "52948",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "43310",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8888",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "42182",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "47118",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "42182",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "25",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38810",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "38810",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "40902",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "40902",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "45371",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "52488",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52336",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "52336",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "45371",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "33635",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33635",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48970",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "48970",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "45893",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "45893",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35353",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "24056",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5455",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48972",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "61160",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "102",
+  "event.dest_port": "22",
+  "n": "25"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "101",
+  "event.dest_port": "22",
+  "n": "25"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "54599",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "80",
+  "n": "87"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "7000",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "57312",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "23956",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38442",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "example.com",
+  "event.dest_port": "80",
+  "n": "12"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "40580",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "1001",
+  "event.http.hostname": "example.com",
+  "event.dest_port": "80",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "example.com",
+  "event.dest_port": "40580",
+  "n": "10"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "80",
+  "n": "24"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2007",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "80",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "48504",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2001",
+  "event.http.hostname": "example.com",
+  "event.dest_port": "80",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "38442",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "51818",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "en.wikipedia.org",
+  "event.dest_port": "60114",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43706",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "55522",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "en.wikipedia.org",
+  "event.dest_port": "38816",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "46538",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "example.com",
+  "event.dest_port": "38940",
+  "n": "10"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9887",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "neverssl.com",
+  "event.dest_port": "46538",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38940",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "neverssl.com",
+  "event.dest_port": "80",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5672",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2345",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "23",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5592",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "62289",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "49085",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3555",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "34318",
+  "n": "21"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "40352",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "api.github.com",
+  "event.dest_port": "443",
+  "n": "54"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "443",
+  "n": "124"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2000",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "443",
+  "n": "7"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "46194",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "51145",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35694",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43310",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "52390",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52488",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "47118",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "n": "9"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "52782",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8886",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2991",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "52738",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52738",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "37365",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "37365",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "50336",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50336",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "50428",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "22",
+  "n": "26"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "58218",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "58218",
+  "n": "10"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "22",
+  "n": "29"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50428",
+  "n": "12"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "api.github.com",
+  "event.dest_port": "49236",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "143",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "docs.github.com",
+  "event.dest_port": "59300",
+  "n": "33"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "44910",
+  "n": "21"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "443",
+  "n": "111"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "57312",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2004",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "443",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "51248",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "4040",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48504",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "541",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "44764",
+  "n": "41"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.wikipedia.org",
+  "event.dest_port": "51714",
+  "n": "381"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8080",
+  "n": "31"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "44606",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "38022",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "20",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "51818",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "243",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "60114",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "en.wikipedia.org",
+  "event.dest_port": "443",
+  "n": "54"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "3000",
+  "event.tls.sni": "en.wikipedia.org",
+  "event.dest_port": "443",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38816",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55522",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "34439",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "26813",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8443",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38513",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "37235",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "73",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "4000",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "10997",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55788",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "60445",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "3010",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "23756",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2002",
+  "event.tls.sni": "api.github.com",
+  "event.dest_port": "443",
+  "n": "3"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "api.github.com",
+  "event.dest_port": "44768",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33389",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "8080",
+  "n": "24"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44768",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "32980",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "443",
+  "n": "66"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "32980",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "34318",
+  "n": "7"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "55818",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "32968",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52390",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "47456",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52782",
+  "n": "12"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "47456",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "22223",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8081",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43605",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "45685",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5353",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "52018",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52018",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "5353",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "47910",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "47910",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "checkip.amazonaws.com",
+  "event.dest_port": "35572",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38496",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "38496",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "34987",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "34987",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "4978",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "26827",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "21237",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "en.wikipedia.org",
+  "event.dest_port": "44528",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "docs.github.com",
+  "event.dest_port": "443",
+  "n": "36"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52434",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "8080",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "52434",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "49236",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44910",
+  "n": "7"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "33116",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "github.com",
+  "event.dest_port": "40806",
+  "n": "389"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "52420",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52420",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "40806",
+  "n": "402"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33116",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9999",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "github.com",
+  "event.dest_port": "443",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "37489",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52414",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "80",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "52874",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2007",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "8080",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "59300",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2002",
+  "event.tls.sni": "docs.github.com",
+  "event.dest_port": "443",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "14828",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9743",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35147",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44606",
+  "n": "16"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "51714",
+  "n": "98"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.wikipedia.org",
+  "event.dest_port": "443",
+  "n": "18"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44764",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "63969",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43010",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "43010",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38022",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "d2glxqk2uabbnd.cloudfront.net",
+  "event.dest_port": "44458",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "d2glxqk2uabbnd.cloudfront.net",
+  "event.dest_port": "443",
+  "n": "25"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "d2glxqk2uabbnd.cloudfront.net",
+  "event.dest_port": "50938",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "d2glxqk2uabbnd.cloudfront.net",
+  "event.dest_port": "50916",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2525",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "41316",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48120",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "39241",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "50928",
+  "n": "21"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "50192",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "59090",
+  "n": "49"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55818",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "5023",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "443",
+  "n": "151"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "43230",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "57982",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "43206",
+  "n": "33"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "57990",
+  "n": "33"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "43252",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "43240",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43893",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "10006",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50519",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "35572",
+  "n": "15"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "50519",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "32942",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "32942",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "33999",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33999",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "1433",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "48470",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "48470",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44528",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "52874",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "6060",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "60099",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "24372",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "api.github.com",
+  "event.dest_port": "49476",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "38532",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50938",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "44458",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50916",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "docs.github.com",
+  "event.dest_port": "38812",
+  "n": "33"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "8113",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "www.iana.org",
+  "event.dest_port": "53034",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "49448",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "15066",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "2443",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "30468",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "example.com",
+  "event.dest_port": "40324",
+  "n": "5"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "57184",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "50048",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50048",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "api.github.com",
+  "event.dest_port": "57184",
+  "n": "45"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "50928",
+  "n": "7"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "59090",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43206",
+  "n": "12"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43218",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "43250",
+  "n": "14"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "58002",
+  "n": "29"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "58002",
+  "n": "12"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "57996",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "57996",
+  "n": "33"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "43218",
+  "n": "33"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "57990",
+  "n": "13"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.tls.sni": "public.ecr.aws",
+  "event.dest_port": "43250",
+  "n": "37"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "24444",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "33263",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "33263",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "57097",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "57097",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "6008",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "51977",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "51977",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.dest_port": "40173",
+  "n": "2"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "40173",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "TARGET_IP",
+  "event.dest_port": "55924",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38812",
+  "n": "17"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55924",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "9969",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "22222",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "38440",
+  "n": "4"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201001",
+  "event.http.hostname": "httpbin.org",
+  "event.dest_port": "38440",
+  "n": "6"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "67",
+  "n": "1"
+ },
+ {
+  "event.alert.action": "allowed",
+  "event.alert.signature_id": "2201000",
+  "event.dest_port": "55019",
+  "n": "1"
+ },
+ {
+  "n": "2"
+ }
+]

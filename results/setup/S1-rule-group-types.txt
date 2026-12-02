@@ -1,0 +1,44 @@
+{
+ "rule_group_creation": {
+  "classic:alert-domains": "arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-alert-domains",
+  "fw:alert-domains": "ERROR: An error occurred (InvalidRequestException) when calling the CreateRuleGroup operation: GeneratedRulesType is invalid, parameter: [GeneratedRulesType 'ALERTLIST' is not supported for FIREWALL rule groups; supported: ALLOWLIST], context: RulesSource.RulesSourceList.GeneratedRulesType",
+  "classic:allow-domains": "arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-allow-domains",
+  "fw:allow-domains": "arn:aws:network-firewall:us-east-1:111122223333:firewall-rulegroup/lab2-allow-domains",
+  "classic:allow-scoped-b": "arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-allow-scoped-b",
+  "fw:allow-scoped-b": "arn:aws:network-firewall:us-east-1:111122223333:firewall-rulegroup/lab2-allow-scoped-b",
+  "classic:ports": "arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-ports",
+  "fw:ports": "arn:aws:network-firewall:us-east-1:111122223333:firewall-rulegroup/lab2-ports",
+  "classic:suricata-https": "arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-suricata-https",
+  "fw:suricata-https": "arn:aws:network-firewall:us-east-1:111122223333:firewall-rulegroup/lab2-suricata-https",
+  "classic:big-list": "arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-big-list",
+  "fw:big-list": "arn:aws:network-firewall:us-east-1:111122223333:firewall-rulegroup/lab2-big-list",
+  "dup-test:STATEFUL": "REJECTED: An error occurred (InvalidRequestException) when calling the CreateRuleGroup operation: Targets has duplicate values, parameter: [.github.com], context: RulesSource.RulesSourceList.Targets[1]",
+  "dup-test:FIREWALL": "REJECTED: An error occurred (InvalidRequestException) when calling the CreateRuleGroup operation: Targets has duplicate values, parameter: [.github.com], context: RulesSource.RulesSourceList.Targets[1]",
+  "dup-test": true,
+  "fw:https-all": "arn:aws:network-firewall:us-east-1:111122223333:firewall-rulegroup/lab2-https-all",
+  "fw:scoped-b-explicit": "arn:aws:network-firewall:us-east-1:111122223333:firewall-rulegroup/lab2-scoped-b-explicit"
+ },
+ "S1_classic_and_firewall_with_plural_key": {
+  "classic:alert-domains": "REFUSED: Rule configuration validation failed with error: rule group ARN is of incorrect entity type, parameter: [arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-alert-domains] (NFW requestId=00000000-0000-0000-0000-000000000001)",
+  "classic:allow-domains": "REFUSED: Rule configuration validation failed with error: rule group ARN is of incorrect entity type, parameter: [arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-allow-domains] (NFW requestId=00000000-0000-0000-0000-000000000002)",
+  "fw:allow-domains": "REFUSED: configuration key 'FirewallRuleGroupEntries' is not valid for an INSPECTION rule of firewall type IGW_FIREWALL. It is not a recognised Network Firewall configuration key for this rule type.",
+  "classic:allow-scoped-b": "REFUSED: Rule configuration validation failed with error: rule group ARN is of incorrect entity type, parameter: [arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-allow-scoped-b] (NFW requestId=00000000-0000-0000-0000-000000000003)",
+  "fw:allow-scoped-b": "REFUSED: configuration key 'FirewallRuleGroupEntries' is not valid for an INSPECTION rule of firewall type IGW_FIREWALL. It is not a recognised Network Firewall configuration key for this rule type.",
+  "classic:ports": "REFUSED: Rule configuration validation failed with error: rule group ARN is of incorrect entity type, parameter: [arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-ports] (NFW requestId=00000000-0000-0000-0000-000000000004)",
+  "fw:ports": "REFUSED: configuration key 'FirewallRuleGroupEntries' is not valid for an INSPECTION rule of firewall type IGW_FIREWALL. It is not a recognised Network Firewall configuration key for this rule type.",
+  "classic:suricata-https": "REFUSED: Rule configuration validation failed with error: rule group ARN is of incorrect entity type, parameter: [arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-suricata-https] (NFW requestId=00000000-0000-0000-0000-000000000005)",
+  "fw:suricata-https": "REFUSED: configuration key 'FirewallRuleGroupEntries' is not valid for an INSPECTION rule of firewall type IGW_FIREWALL. It is not a recognised Network Firewall configuration key for this rule type.",
+  "classic:big-list": "REFUSED: Rule configuration validation failed with error: rule group ARN is of incorrect entity type, parameter: [arn:aws:network-firewall:us-east-1:111122223333:stateful-rulegroup/lab-big-list] (NFW requestId=00000000-0000-0000-0000-000000000006)",
+  "fw:big-list": "REFUSED: configuration key 'FirewallRuleGroupEntries' is not valid for an INSPECTION rule of firewall type IGW_FIREWALL. It is not a recognised Network Firewall configuration key for this rule type.",
+  "fw:https-all": "REFUSED: configuration key 'FirewallRuleGroupEntries' is not valid for an INSPECTION rule of firewall type IGW_FIREWALL. It is not a recognised Network Firewall configuration key for this rule type."
+ },
+ "S1_ips_singular_key": {
+  "ports": "ACCEPTED",
+  "https-all": "ACCEPTED",
+  "alert-domains": "ACCEPTED",
+  "allow-domains": "ACCEPTED",
+  "allow-scoped-b": "ACCEPTED",
+  "big-list": "ACCEPTED"
+ },
+ "analysis_rule_error": "An error occurred (ValidationException) when calling the CreateRule operation: Rule configuration validation failed with error: Given VPC is inaccessible from account (NFW requestId=00000000-0000-0000-0000-000000000007)"
+}

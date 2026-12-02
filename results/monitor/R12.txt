@@ -1,0 +1,5 @@
+lab-b-private-1:
+301  https://en.wikipedia.org
+200  https://example.com
+lab-a-private-1:
+301  https://en.wikipedia.org

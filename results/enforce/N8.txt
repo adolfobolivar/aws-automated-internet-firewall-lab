@@ -1,0 +1,17 @@
+### default=outbound-only
+000  https://example.com
+000  https://www.iana.org
+public_ip=000
+NAT gateway public IP: 203.0.113.83  private IP: 10.20.11.5
+lab-b-private-1 IP: 10.20.1.228
+alert log (lab-b firewall):
+
+
+### default=flexible
+200  https://example.com
+000  https://www.iana.org
+public_ip=203.0.113.83
+NAT gateway public IP: 203.0.113.83  private IP: 10.20.11.5
+lab-b-private-1 IP: 10.20.1.228
+alert log (lab-b firewall):
+{'event.src_ip': '10.20.11.5', 'event.tls.sni': 'checkip.amazonaws.com', 'event.alert.action': 'allowed', 'n': '1'}

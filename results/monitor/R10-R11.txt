@@ -1,0 +1,5 @@
+NO REPLY timed out ['TARGET_IP', '123', '3000']
+3 packets transmitted, 0 received, 100% packet loss, time 2059ms
+
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 2.458/2.871/3.664/0.560 ms

@@ -1,0 +1,4 @@
+NO REPLY timed out ['TARGET_IP', '123', '3000']
+3 packets transmitted, 0 received, 100% packet loss, time 2095ms
+
+3 packets transmitted, 0 received, 100% packet loss, time 2077ms

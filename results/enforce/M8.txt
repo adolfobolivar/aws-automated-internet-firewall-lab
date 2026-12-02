@@ -1,0 +1,4 @@
+Status=Failed
+200 https://example.com (want allowed)
+200 https://api.github.com (want allowed)
+200 https://www.wikipedia.org (want blocked)

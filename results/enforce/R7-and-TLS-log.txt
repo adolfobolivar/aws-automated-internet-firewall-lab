@@ -1,0 +1,394 @@
+{
+ "R7_allowed_with_domain_since_policy_v2": [
+  {
+   "event.alert.engine": "fw",
+   "event.alert.signature_id": "103",
+   "n": "127"
+  },
+  {
+   "event.alert.engine": "td",
+   "event.alert.signature_id": "1004",
+   "event.tls.sni": "checkip.amazonaws.com",
+   "n": "6"
+  },
+  {
+   "event.alert.engine": "td",
+   "event.alert.signature_id": "1000",
+   "event.tls.sni": "example.com",
+   "n": "10"
+  },
+  {
+   "event.alert.engine": "fw",
+   "event.alert.signature_id": "3101",
+   "event.tls.sni": "en.wikipedia.org",
+   "n": "1"
+  },
+  {
+   "event.alert.engine": "td",
+   "event.alert.signature_id": "1002",
+   "event.tls.sni": "api.github.com",
+   "n": "3"
+  },
+  {
+   "event.alert.engine": "td",
+   "event.alert.signature_id": "1007",
+   "event.http.hostname": "httpbin.org",
+   "n": "4"
+  },
+  {
+   "event.alert.engine": "td",
+   "event.alert.signature_id": "1002",
+   "event.tls.sni": "docs.github.com",
+   "n": "1"
+  }
+ ],
+ "R7_flows_to_443_80_since_policy_v2": [
+  {
+   "event.netflow.alerted": "1",
+   "flows": "120"
+  },
+  {
+   "event.netflow.alerted": "0",
+   "flows": "6"
+  }
+ ],
+ "blocked_by_domain_since_policy_v2": [
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "11707",
+   "n": "2100"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "9003",
+   "n": "211"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.tls.sni": "www.iana.org",
+   "event.dest_port": "443",
+   "n": "12"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "52876",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "30718",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "161",
+   "n": "3"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "17185",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "28003",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "17826",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "34567",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "2222",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "2443",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "63601",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "7443",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "11935",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.http.hostname": "LAB_A_PUBLIC_IP",
+   "event.dest_port": "80",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "51810",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "5351",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "n": "10"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "3868",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "7474",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "19",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "26030",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "55",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "5060",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "17186",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "2152",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "111",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "32414",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "5349",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "53",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "7777",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.tls.sni": "www.wikipedia.org",
+   "event.dest_port": "443",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.tls.sni": "en.wikipedia.org",
+   "event.dest_port": "443",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "4800",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "17183",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "22",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.http.hostname": "TARGET_IP",
+   "event.dest_port": "8080",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "443",
+   "n": "2"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "9999",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.http.hostname": "TARGET_IP",
+   "event.dest_port": "80",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201001",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.http.hostname": "neverssl.com",
+   "event.dest_port": "80",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "443",
+   "n": "10"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "2375",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "24386",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "63144",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "69",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "55257",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "1",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "14877",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "61327",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "1433",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "62171",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "10430",
+   "n": "1"
+  },
+  {
+   "event.alert.signature_id": "2201000",
+   "event.firewall.policy": "drop:flow,alert",
+   "event.dest_port": "123",
+   "n": "1"
+  }
+ ],
+ "TLS_log_records": []
+}

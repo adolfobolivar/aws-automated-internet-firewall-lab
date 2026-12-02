@@ -1,0 +1,2 @@
+ssh TARGET_IP: Connection to TARGET_IP port 22 timed out
+ssh github.com: Connection to public-ip-1719 port 22 timed out

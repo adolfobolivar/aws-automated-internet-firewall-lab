@@ -1,0 +1,25 @@
+{
+ "container_association": {
+  "ContainerAssociationName": "lab-ecs",
+  "ContainerAssociationArn": "arn:aws:network-firewall:us-east-1:111122223333:container-association/lab-ecs",
+  "Description": "nfwlab ECS cluster",
+  "Type": "ECS",
+  "ContainerMonitoringConfigurations": [
+   {
+    "ClusterArn": "arn:aws:ecs:us-east-1:111122223333:cluster/nfwlab"
+   }
+  ],
+  "Status": "ACTIVE",
+  "ResolvedCidrCount": 0,
+  "Tags": [
+   {
+    "Key": "lab",
+    "Value": "nfwlab"
+   }
+  ],
+  "UpdateToken": "00000000-0000-0000-0000-000000000019"
+ },
+ "context_stores": [],
+ "alarm_per_firewall": "created",
+ "alarm_fleet_metrics_insights": "created"
+}

@@ -1,0 +1,9 @@
+## A_I_PRIV1
+000  https://example.com
+000  -k https://TARGET_IP/
+## A_I_PUB1
+200  https://example.com
+200  -k https://TARGET_IP/
+## B_I_PRIV1
+000  https://example.com
+000  -k https://TARGET_IP/

@@ -1,0 +1,77 @@
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '443', 'n': '547'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '40806', 'n': '402'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'github.com', 'dport': '40806', 'n': '389'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'www.wikipedia.org', 'dport': '51714', 'n': '376'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '11707', 'n': '216'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'public.ecr.aws', 'dport': '443', 'n': '151'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '51714', 'n': '98'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'www.iana.org', 'dport': '443', 'n': '96'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'checkip.amazonaws.com', 'dport': '443', 'n': '75'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'example.com', 'dport': '443', 'n': '52'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'www.iana.org', 'dport': '59090', 'n': '49'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'dport': '443', 'n': '46'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'api.github.com', 'dport': '57184', 'n': '45'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'en.wikipedia.org', 'dport': '44528', 'n': '45'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'www.iana.org', 'dport': '52390', 'n': '40'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'www.iana.org', 'dport': '44606', 'n': '40'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'api.github.com', 'dport': '49236', 'n': '40'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '80', 'n': '38'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'example.com', 'dport': '52874', 'n': '37'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'github.com', 'dport': '443', 'n': '37'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'checkip.amazonaws.com', 'dport': '55818', 'n': '37'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'checkip.amazonaws.com', 'dport': '35572', 'n': '37'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'public.ecr.aws', 'dport': '43250', 'n': '37'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'docs.github.com', 'dport': '443', 'n': '36'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'api.github.com', 'dport': '443', 'n': '36'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'checkip.amazonaws.com', 'dport': '44764', 'n': '36'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'public.ecr.aws', 'dport': '57990', 'n': '33'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'public.ecr.aws', 'dport': '43206', 'n': '33'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'docs.github.com', 'dport': '38812', 'n': '33'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'public.ecr.aws', 'dport': '57996', 'n': '33'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'public.ecr.aws', 'dport': '43218', 'n': '33'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '9003', 'n': '33'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'example.com', 'dport': '52782', 'n': '32'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'dport': '123', 'n': '32'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'checkip.amazonaws.com', 'dport': '48504', 'n': '32'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'example.com', 'dport': '38022', 'n': '32'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'public.ecr.aws', 'dport': '58002', 'n': '29'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'docs.github.com', 'dport': '59300', 'n': '28'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'd2glxqk2uabbnd.cloudfront.net', 'dport': '443', 'n': '25'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '8080', 'n': '24'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'dport': '50928', 'n': '21'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'host': 'httpbin.org', 'dport': '80', 'n': '18'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'en.wikipedia.org', 'dport': '443', 'n': '18'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'host': 'TARGET_IP', 'dport': '8080', 'n': '18'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'sni': 'www.wikipedia.org', 'dport': '443', 'n': '18'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '59300', 'n': '17'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '38812', 'n': '17'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '123', 'n': '17'}
+{'eng': 'td', 'act': 'allowed', 'verdict': 'accept', 'sid': '104', 'sig': 'lab ntp pass', 'dport': '123', 'n': '17'}
+{'eng': 'td', 'act': 'allowed', 'verdict': 'accept', 'sid': '103', 'sig': 'lab ntp alert', 'dport': '123', 'n': '17'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '59090', 'n': '17'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '44606', 'n': '16'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201001', 'sig': 'SURICATA FW default app policy', 'dport': '44910', 'n': '16'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '35572', 'n': '15'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '55818', 'n': '15'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '44764', 'n': '15'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '52390', 'n': '15'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '48504', 'n': '15'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '57184', 'n': '14'}
+{'eng': 'fw', 'act': 'allowed', 'verdict': 'accept', 'sid': '2201000', 'sig': 'SURICATA FW default packet policy', 'dport': '49236', 'n': '14'}
+[{'event.alert.engine': 'fw', 'event.alert.action': 'allowed', 'event.verdict.action': 'accept', 'event.firewall.policy': 'accept:hook,alert', 'n': '4380'}, {'event.alert.engine': 'td', 'event.alert.action': 'allowed', 'event.verdict.action': 'accept', 'n': '70'}, {'n': '2'}]
+{'sid': '1000', 'sig': 'allowlisted tls example.com', 'sni': 'example.com', 'act': 'allowed', 'n': '4'}
+{'sid': '2000', 'sig': 'allowlisted tls example.com', 'sni': 'example.com', 'act': 'allowed', 'n': '4'}
+{'sid': '103', 'sig': 'lab ntp alert', 'act': 'allowed', 'n': '18'}
+{'sid': '104', 'sig': 'lab ntp pass', 'act': 'allowed', 'n': '18'}
+{'sid': '102', 'sig': 'lab ssh pass', 'act': 'allowed', 'n': '12'}
+{'sid': '101', 'sig': 'lab ssh alert', 'act': 'allowed', 'n': '12'}
+{'sid': '2004', 'sig': 'allowlisted tls checkip.amazonaws.com', 'sni': 'checkip.amazonaws.com', 'act': 'allowed', 'n': '4'}
+{'sid': '1004', 'sig': 'allowlisted tls checkip.amazonaws.com', 'sni': 'checkip.amazonaws.com', 'act': 'allowed', 'n': '4'}
+{'sid': '2002', 'sig': 'allowlisted tls .github.com', 'sni': 'api.github.com', 'act': 'allowed', 'n': '3'}
+{'sid': '1002', 'sig': 'allowlisted tls .github.com', 'sni': 'api.github.com', 'act': 'allowed', 'n': '3'}
+{'sid': '2007', 'sig': 'allowlisted http httpbin.org', 'host': 'httpbin.org', 'act': 'allowed', 'n': '4'}
+{'sid': '1007', 'sig': 'allowlisted http httpbin.org', 'host': 'httpbin.org', 'act': 'allowed', 'n': '4'}
+{'sid': '2002', 'sig': 'allowlisted tls .github.com', 'sni': 'docs.github.com', 'act': 'allowed', 'n': '2'}
+{'sid': '1002', 'sig': 'allowlisted tls .github.com', 'sni': 'docs.github.com', 'act': 'allowed', 'n': '2'}
+{'n': '2'}
+[{'bin(1h)': '2026-12-02 01:00:00.000', 'count(*)': '2'}]

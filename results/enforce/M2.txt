@@ -1,0 +1,8 @@
+{
+ "delete_firewall": "An error occurred (InvalidRequestException) when calling the DeleteFirewall operation: IGW Firewalls must be created and updated through AWS Network Security Manager.",
+ "update_delete_protection": "An error occurred (InvalidRequestException) when calling the UpdateFirewallDeleteProtection operation: IGW Firewalls must be created and updated through AWS Network Security Manager.",
+ "update_logging_configuration(empty)": "An error occurred (InvalidRequestException) when calling the UpdateLoggingConfiguration operation: IGW Firewalls must be created and updated through AWS Network Security Manager.",
+ "update_firewall_analysis_settings": "An error occurred (InvalidRequestException) when calling the UpdateFirewallAnalysisSettings operation: IGW Firewalls must be created and updated through AWS Network Security Manager.",
+ "update_firewall_policy_v2(ACCEPT)": "'FirewallPolicy'",
+ "describe referenced rule group": "ok, update token present"
+}

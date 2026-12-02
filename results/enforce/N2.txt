@@ -1,0 +1,338 @@
+[
+ {
+  "eni": "eni-00000000000000001",
+  "path": "9",
+  "dport": "123",
+  "n": "24",
+  "instance": "A_I_ECS"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "9",
+  "dport": "123",
+  "n": "30",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000003",
+  "path": "9",
+  "dport": "123",
+  "n": "27",
+  "instance": "A_I_PRIV2"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "9",
+  "dport": "123",
+  "n": "56",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "9",
+  "dport": "443",
+  "n": "11",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000005",
+  "path": "9",
+  "dport": "123",
+  "n": "25",
+  "instance": "B_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000003",
+  "path": "9",
+  "dport": "443",
+  "n": "27",
+  "instance": "A_I_PRIV2"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "9",
+  "dport": "443",
+  "n": "117",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000005",
+  "path": "9",
+  "dport": "443",
+  "n": "24",
+  "instance": "B_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "9",
+  "dport": "22",
+  "n": "8",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "9",
+  "dport": "44876",
+  "n": "1",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "7",
+  "dport": "443",
+  "n": "13",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "9",
+  "dport": "80",
+  "n": "20",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "9",
+  "dport": "0",
+  "n": "6",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "9",
+  "dport": "8080",
+  "n": "9",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000006",
+  "path": "9",
+  "dport": "443",
+  "n": "6",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000006",
+  "path": "9",
+  "dport": "8080",
+  "n": "1",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000006",
+  "path": "9",
+  "dport": "80",
+  "n": "2",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "9",
+  "dport": "9999",
+  "n": "4",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "7",
+  "dport": "443",
+  "n": "11",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000007",
+  "path": "9",
+  "dport": "80",
+  "n": "5",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000007",
+  "path": "9",
+  "dport": "443",
+  "n": "6",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000007",
+  "path": "9",
+  "dport": "8080",
+  "n": "1",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000008",
+  "path": "7",
+  "dport": "443",
+  "n": "11",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "9",
+  "dport": "80",
+  "n": "5",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "9",
+  "dport": "37235",
+  "n": "1",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000009",
+  "path": "9",
+  "dport": "443",
+  "n": "4",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000009",
+  "path": "9",
+  "dport": "8080",
+  "n": "1",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000009",
+  "path": "9",
+  "dport": "80",
+  "n": "2",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000005",
+  "path": "7",
+  "dport": "443",
+  "n": "11",
+  "instance": "B_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000001",
+  "path": "9",
+  "dport": "443",
+  "n": "18",
+  "instance": "A_I_ECS"
+ },
+ {
+  "eni": "eni-00000000000000010",
+  "path": "9",
+  "dport": "8080",
+  "n": "1",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000010",
+  "path": "9",
+  "dport": "80",
+  "n": "2",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000010",
+  "path": "9",
+  "dport": "443",
+  "n": "4",
+  "instance": "other (endpoint/ECS task ENI)"
+ },
+ {
+  "eni": "eni-00000000000000001",
+  "path": "7",
+  "dport": "443",
+  "n": "1",
+  "instance": "A_I_ECS"
+ },
+ {
+  "eni": "eni-00000000000000003",
+  "path": "7",
+  "dport": "443",
+  "n": "11",
+  "instance": "A_I_PRIV2"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "8",
+  "dport": "123",
+  "n": "52",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000001",
+  "path": "8",
+  "dport": "123",
+  "n": "48",
+  "instance": "A_I_ECS"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "8",
+  "dport": "123",
+  "n": "80",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "8",
+  "dport": "443",
+  "n": "25",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "8",
+  "dport": "37422",
+  "n": "1",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000005",
+  "path": "8",
+  "dport": "123",
+  "n": "44",
+  "instance": "B_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000003",
+  "path": "8",
+  "dport": "123",
+  "n": "72",
+  "instance": "A_I_PRIV2"
+ },
+ {
+  "eni": "eni-00000000000000004",
+  "path": "8",
+  "dport": "58844",
+  "n": "1",
+  "instance": "A_I_PUB1"
+ },
+ {
+  "eni": "eni-00000000000000005",
+  "path": "8",
+  "dport": "443",
+  "n": "7",
+  "instance": "B_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000002",
+  "path": "8",
+  "dport": "443",
+  "n": "10",
+  "instance": "A_I_PRIV1"
+ },
+ {
+  "eni": "eni-00000000000000001",
+  "path": "8",
+  "dport": "443",
+  "n": "11",
+  "instance": "A_I_ECS"
+ },
+ {
+  "eni": "eni-00000000000000003",
+  "path": "8",
+  "dport": "443",
+  "n": "6",
+  "instance": "A_I_PRIV2"
+ }
+]

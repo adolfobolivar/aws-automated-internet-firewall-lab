@@ -1,0 +1,10 @@
+[
+ {
+  "@timestamp": "2026-12-02 01:57:55.125",
+  "@message": "Permissions are set correctly to allow AWS CloudWatch Logs to write into your logs while creating a subscription."
+ },
+ {
+  "@timestamp": "2026-12-02 01:57:49.347",
+  "@message": "Permissions are set correctly to allow AWS CloudWatch Logs to write into your logs while creating a subscription."
+ }
+]

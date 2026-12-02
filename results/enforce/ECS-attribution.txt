@@ -1,0 +1,481 @@
+{
+ "ecs_task": "task=00000000000000000000000000000003 ip=10.10.1.123 stopped=Essential container in task exited exit=0 reason=None\n200  https://example.com\n000  https://www.iana.org\n200  http://httpbin.org/get",
+ "ec2_A1": "200  https://example.com",
+ "alert_log_sid_4101_4102": [],
+ "alert_log_by_src": [
+  {
+   "event.src_ip": "203.0.113.5",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.6",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.7",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.8",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.9",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.10",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.11",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.12",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.13",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.14",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.15",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.16",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.17",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.18",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.19",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.20",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.21",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.22",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.23",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.24",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.25",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.26",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.27",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.28",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.29",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.30",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.31",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.32",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.33",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.34",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.35",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.36",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.37",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.38",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.39",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.40",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.41",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.42",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.43",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.44",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.45",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.46",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.47",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.48",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.49",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.50",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.51",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.52",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.53",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.54",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.55",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.56",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.57",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.58",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.59",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.60",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.61",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.62",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.63",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.64",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.65",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.66",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.67",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.68",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.69",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.70",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.71",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.72",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.73",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.74",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.75",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.76",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.77",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.78",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.79",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.80",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "203.0.113.81",
+   "event.alert.signature_id": "2201000",
+   "event.alert.action": "blocked",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "10.10.2.215",
+   "event.alert.signature_id": "103",
+   "event.alert.action": "allowed",
+   "n": "1"
+  },
+  {
+   "event.src_ip": "10.20.11.5",
+   "event.alert.signature_id": "103",
+   "event.alert.action": "allowed",
+   "n": "1"
+  }
+ ]
+}

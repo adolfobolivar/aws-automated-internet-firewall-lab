@@ -1,0 +1,2 @@
+ssh TARGET_IP: ssh: connect to host TARGET_IP port 22: Connection timed out
+ssh github.com: ssh: connect to host github.com port 22: Connection timed out
